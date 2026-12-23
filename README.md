@@ -1,23 +1,27 @@
 # Ax-Schanuel for the Carlitz Exponential
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-lightblue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25477399.svg)](https://doi.org/10.5281/zenodo.25477399)
-[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-20-000106.svg)](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000106&version=1)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25477399-blue.svg)](https://doi.org/10.5281/zenodo.25477399)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-20-000106.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000106&version=2)
 
 This repository contains a Lean 4 / Mathlib formalization of a formal Ax-Schanuel theorem
 for the Carlitz exponential. It also covers the exponentials of the rank-one Drinfeld
 modules $\theta X + X^{q^r}$ for several values of $r$ at once, together with their
 hyperderivatives in $\theta$.
 
+The paper describing these results is available as a preprint:
+A. Todorov, *Ax-Schanuel for Carlitz Exponentials of Several Ranks*,
+Hexagon preprint [hexagon:2612.05930](https://hexagonmath.org/2612.05930) (2026).
+A PDF copy of the current version is included in this repository as
+[`manuscript/ax-schanuel-carlitz-exponentials-several-ranks.pdf`](manuscript/ax-schanuel-carlitz-exponentials-several-ranks.pdf).
+
 All proofs are unconditional and contain no `sorry`. Each main theorem depends only on
 the axioms `propext`, `Classical.choice` and `Quot.sound`. The function-field Chebotarev
 estimate that the proof needs is also proved here.
 
-> **Status.** Version 0.1 (the ordinary Carlitz exponential) was machine-verified at commit
-> `cf6b83a` and registered in Palomar as
-> [entry PALOMAR-2026-12-20-000106, version 1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000106&version=1).
-> Version 0.2 adds the theorem for mixed ranks and hyperderivatives, and has not yet been
-> registered.
+> **Status.** All three main theorems were machine-verified at commit `9558094` (version 0.2)
+> and registered in Palomar as
+> [entry PALOMAR-2026-12-20-000106, version 2](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000106&version=2).
 
 ## Background
 
@@ -165,6 +169,7 @@ importing only Mathlib.
 | [`CarlitzAxSchanuel/Arithmetic/`](CarlitzAxSchanuel/Arithmetic) | Rank condition for the Carlitz exponential |
 | [`CarlitzAxSchanuel/Chebotarev/`](CarlitzAxSchanuel/Chebotarev) | Prime counts with prescribed Frobenius |
 | [`CarlitzAxSchanuel/MixedRank/`](CarlitzAxSchanuel/MixedRank) | Definitions, reduction and rank condition for Theorem 2 |
+| [`manuscript/`](manuscript) | The accompanying preprint |
 | [`scripts/`](scripts) | Axiom printout and a local Challenge/Solution check |
 
 The development has about 71,000 lines of Lean: about 33,000 in `MixedRank/` and
@@ -206,6 +211,7 @@ Comparator run is in the [Palomar workflow](.github/workflows/palomar.yml).
 - Brownawell, W. D., & Masser, D. (2022). Unlikely intersections for curves in products of Carlitz modules. *Mathematische Zeitschrift, 302*(1), 1-45. [doi:10.1007/s00209-022-03039-y](https://doi.org/10.1007/s00209-022-03039-y)
 - Kowalski, P. (2024). Positive characteristic Ax-Schanuel. *Model Theory, 3*(2), 685-700. [doi:10.2140/mt.2024.3.685](https://doi.org/10.2140/mt.2024.3.685)
 - Rosen, M. (2002). *Number Theory in Function Fields*. Graduate Texts in Mathematics 210, Springer. [doi:10.1007/978-1-4757-6046-0](https://doi.org/10.1007/978-1-4757-6046-0)
+- Todorov, A. (2026). *Ax-Schanuel for Carlitz exponentials of several ranks* [Preprint]. [Hexagon 2612.05930](https://hexagonmath.org/2612.05930)
 
 ## Citation and license
 
